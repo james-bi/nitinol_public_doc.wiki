@@ -18,9 +18,9 @@
 
 **Statistics**
 *  [Hypothesis](#Hypothesis)  
-*  [Incumbent](#Incumbent)  
-*  [Alternative](#Alternative)  
-*  [Significant](#Significant)  
+*  [Null Hypothesis / Incumbent](#Incumbent)  
+*  [Alternative Hypothesis](#Alternative)  
+*  [Statistically Significant](#Significant)  
 
 ## Test
 ### Factor
