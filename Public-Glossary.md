@@ -2,11 +2,23 @@
 # Glossary
 
 **Test**
-*  [Factor](#Factor)
-*  [Level](#Level)
+*  [Factor](#Factor)  
+*  [Level](#Level)  
 **Tool**
-
+*  [Nitinol](#Nitinol)  
+*  [Strategy](#Strategy)  
+*  [Filter](#Filter)  
+*  [Rule Set](#Rule Set)  
+*  [Rule](#Rule)  
+*  [Decision](#Decision)  
+*  [Outcome](#Outcome)  
+*  [Asset](#Asset)  
+*  [Optimiser](#Optimiser)  
 **Statistics**
+*  [Hypothesis](#Hypothesis)  
+*  [Incumbent](#Incumbent)  
+*  [Alternative](#Alternative)  
+*  [Significant](#Significant)  
 
 ## Test
 ### Factor
@@ -37,11 +49,11 @@ A multiple outcome (made of N assets)
 
 ## Statistics
 
-### Hypothesis
+### <a name="Hypothesis">Hypothesis</a>
 Something to test  
-### Null Hypothesis / Incumbent
+### <a name="Incumbent">Null Hypothesis / Incumbent</a>
 The current version of something that will be tested against a new approach  
-### Alternative Hypothesis
+### <a name="Alternative">Alternative Hypothesis</a>
 The new version of something that may be better than the current version  
-### Statistically Significant
+### <a name="Significant">Statistically Significant</a>
 When the probability that the difference measured given a certain amount of data falls below a pre determined probability  
