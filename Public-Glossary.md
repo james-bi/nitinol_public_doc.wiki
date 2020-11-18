@@ -1,6 +1,13 @@
 
 # Glossary
 
+**Test**
+*  [Factor](#Factor)
+*  [Level](#Level)
+**Tool**
+
+**Statistics**
+
 ## Test
 ### Factor
 A characteristic used to describe something (e.g. City)  
