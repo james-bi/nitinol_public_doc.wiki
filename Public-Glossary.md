@@ -4,6 +4,7 @@
 **Test**
 *  [Factor](#Factor)  
 *  [Level](#Level)  
+
 **Tool**
 *  [Nitinol](#Nitinol)  
 *  [Strategy](#Strategy)  
@@ -14,6 +15,7 @@
 *  [Outcome](#Outcome)  
 *  [Asset](#Asset)  
 *  [Optimiser](#Optimiser)  
+
 **Statistics**
 *  [Hypothesis](#Hypothesis)  
 *  [Incumbent](#Incumbent)  
