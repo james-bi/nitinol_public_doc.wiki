@@ -9,7 +9,7 @@
 *  [Nitinol](#Nitinol)  
 *  [Strategy](#Strategy)  
 *  [Filter](#Filter)  
-*  [Rule Set](#Rule Set)  
+*  [Rule Set](#Rule_Set)  
 *  [Rule](#Rule)  
 *  [Decision](#Decision)  
 *  [Outcome](#Outcome)  
@@ -30,23 +30,23 @@ A value a factor can hold (e.g. Madrid)
 
 ## Tool
 _In hierarchical order_
-### Nitinol
+### <a name="Nitinol">Nitinol</a>
 The name of the project
-### Strategy
+### <a name="Strategy">Strategy</a>
 An implementation of Nitinol. 1:1 Relationship with a Nitinol Tag  
-### Filter
+### <a name="Filter">Filter</a>
 Logical division of traffic by characteristics. Not statistically safe  
-### Rule Set
+### <a name="Rule_Set">Rule Set</a>
 Random division of traffic. Statistically safe  
-### Rule
+### <a name="Rule">Rule</a>
 Logical division of traffic by characteristics. Statistically safe  
-### Decision
+### <a name="Decision">Decision</a>
 Process of evaluating a strategy. When random and non random division of traffic reaches an output  
-### Outcome
-The output value of Nitinol  
-### Asset
+### <a name="Outcome">Outcome</a>
+The output value of a Nitinol strategy  
+### <a name="Asset">Asset</a>
 A singular outcome  
-### Optimiser
+### <a name="Optimiser">Optimiser</a>
 A multiple outcome (made of N assets)  
 
 ## Statistics
